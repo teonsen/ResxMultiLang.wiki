@@ -6,8 +6,12 @@ It can,
 
 # How can I use it?
 1. Select the base .resx file
+
 2. Type a word to localize, or edit on the spreadsheet.
+
 3. Save
+![](https://github.com/teonsen/ResxMultiLang/wiki/images/img1.png)
+
 That's it!!
 
 # Limitations
