@@ -5,16 +5,21 @@ It can,
 - Write it to .resx file.
 
 # How can I use it?
-1. Select the base .resx file
+1. Make these 4 .resx files. Empty resource file will do.
+  - Resources.resx (English)(base)
+  - Resources.zh-CN.resx (Simplified Chinese)
+  - Resources.zh-TW.resx (Traditional Chinese)
+  - Resources.ja-JP.resx (Japanese)
 
-2. Type a word to localize, or edit on the spreadsheet.
+2. Select the base .resx file
 
-3. Save
+3. Type a word to localize, or edit on the spreadsheet.
+
+4. Save
 ![](https://github.com/teonsen/ResxMultiLang/wiki/images/img1.png)
 
 That's it!!
 
 # Limitations
 - Only Chinese/Japanese/English are available as the language you translate from.
-- Need all the .resx files to write. such as *.resx, *.zh-CN.resx, *.zh-TW.resx, *.ja-JP.resx.
 
